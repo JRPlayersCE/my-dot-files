@@ -1,0 +1,14 @@
+[general]
+bars = 12
+framerate = 60
+autosens = 2
+
+[output]
+method = raw
+raw_target = /dev/stdout
+data_format = ascii
+ascii_max_range = 9
+
+[smoothing]
+monstercat = 1
+noise_reduction = 0

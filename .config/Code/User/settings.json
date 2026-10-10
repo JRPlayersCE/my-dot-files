@@ -1,0 +1,19 @@
+{
+  "chat.disableAIFeatures": true,
+  "editor.formatOnPaste": true,
+  "editor.formatOnSave": true,
+  "editor.fontFamily": "'JetBrainsMono Nerd Font', Consolas, 'Courier New', monospace",
+  "terminal.integrated.fontFamily": "'JetBrainsMono Nerd Font'",
+  "editor.fontWeight": "normal",
+  "workbench.colorTheme": "Everforest Dark",
+  "workbench.iconTheme": "material-icon-theme",
+  "git.autofetch": true,
+  "material-icon-theme.activeIconPack": "react",
+  "material-icon-theme.saturation": 0.5,
+  "material-icon-theme.opacity": 0.85,
+  "material-icon-theme.folders.color": "#8ba48f",
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[lua]": {
+    "editor.defaultFormatter": "JohnnyMorganz.stylua"
+  }
+}

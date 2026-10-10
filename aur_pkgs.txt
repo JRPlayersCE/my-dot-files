@@ -1,0 +1,5 @@
+waypaper
+arronax
+everforest-gtk-theme-git
+everforest-icon-theme-git
+rokit-bin
