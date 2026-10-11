@@ -54,18 +54,22 @@ require("./theme.lua")
 hl.config({
     general = {
         layout = "scrolling",
-        no_focus_fallback = true,
     },
-
     master = {
         new_status = "master",
     },
     dwindle = {
-        preserve_split = true,
+        preserve_split = false,
     },
     scrolling = {
-        fullscreen_on_one_column = true,
+        fullscreen_on_one_column = false,
         focus_fit_method = 0,
+        follow_min_visible = 1,
+        follow_focus = true,
+        direction = "right"
+    },
+    layout = {
+        single_window_aspect_ratio_tolerance = 1,
     },
 
     input = {
@@ -86,16 +90,16 @@ hl.config({
     },
     binds = {
         movefocus_cycles_fullscreen = true,
+        allow_workspace_cycles = true,
     },
     cursor = {
         no_hardware_cursors = true,
         no_warps = true,
     },
 
-    misc = {
-        animate_manual_resizes = true,
-        animate_mouse_windowdragging = true,
-    }
+    xwayland = {
+        create_abstract_socket = true,
+    },
 })
 
 hl.gesture({
@@ -123,19 +127,8 @@ hl.bind(mainMod .. " + TAB", hl.dsp.exec_cmd(open_waypaper))
 hl.bind("CTRL + SHIFT + ESCAPE", hl.dsp.exec_cmd(system_monitor))
 hl.bind("CTRL + SHIFT + S", hl.dsp.exec_cmd("flameshot gui"))
 
-local function focusVert(dir)
-    return function()
-        local prev_window = hl.get_active_window()
-        hl.dispatch(hl.dsp.focus({ direction = dir }))
-        local curr_window = hl.get_active_window()
-        if not curr_window or prev_window == curr_window then
-            hl.dispatch(hl.dsp.focus({ workspace = (dir == "up" and "r-1" or "r+1") }))
-        end
-    end
-end
-
-hl.bind(mainMod .. " + W", focusVert("up"))
-hl.bind(mainMod .. " + S", focusVert("down"))
+hl.bind(mainMod .. " + W", hl.dsp.focus({ workspace = "r-1" }))
+hl.bind(mainMod .. " + S", hl.dsp.focus({ workspace = "r+1" }))
 hl.bind(mainMod .. " + D", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + A", hl.dsp.focus({ direction = "left" }))
 
@@ -188,8 +181,8 @@ hl.bind(mainMod .. " + CTRL + 1", hl.dsp.workspace.toggle_special("mpv"))
 
 hl.bind(mainMod .. " + SPACE + W", hl.dsp.window.move({ workspace = "r-1" }))
 hl.bind(mainMod .. " + SPACE + S", hl.dsp.window.move({ workspace = "r+1" }))
-hl.bind(mainMod .. " + SPACE + A", hl.dsp.window.move({ direction = "left" }))
-hl.bind(mainMod .. " + SPACE + D", hl.dsp.window.move({ direction = "right" }))
+hl.bind(mainMod .. " + SPACE + A", hl.dsp.window.swap({ direction = "left" }))
+hl.bind(mainMod .. " + SPACE + D", hl.dsp.window.swap({ direction = "right" }))
 hl.bind(mainMod .. " + SPACE + X", function()
     hl.dispatch(hl.dsp.window.fullscreen({ action = "set" }))
     hl.dispatch(hl.dsp.window.fullscreen({ action = "unset" }))
