@@ -22,4 +22,3 @@ mpv
 ddcutil
 brightnessctl
 playerctl
-nmap
