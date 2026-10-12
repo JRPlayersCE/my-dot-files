@@ -26,3 +26,4 @@ discord
 pavucontrol
 godot
 blender
+fuse

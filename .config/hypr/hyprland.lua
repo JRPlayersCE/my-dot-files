@@ -60,17 +60,12 @@ hl.config({
         new_status = "master",
     },
     dwindle = {
-        preserve_split = false,
+        preserve_split = true,
     },
     scrolling = {
         fullscreen_on_one_column = false,
         focus_fit_method = 0,
-        follow_min_visible = 1,
-        follow_focus = true,
         direction = "right"
-    },
-    layout = {
-        single_window_aspect_ratio_tolerance = 1,
     },
 
     input = {
@@ -91,7 +86,6 @@ hl.config({
     },
     binds = {
         movefocus_cycles_fullscreen = true,
-        allow_workspace_cycles = true,
     },
     cursor = {
         no_hardware_cursors = true,
