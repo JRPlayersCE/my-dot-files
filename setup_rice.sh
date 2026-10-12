@@ -5,8 +5,8 @@ echo 'Ricing, wait...'
 cp -f .rice/.bashrc ~/
 cp -rf .rice/.config/* ~/.config/
 
-rm -rf ~/.config/hypr/wallpapers
-cp -rf .rice/.config/hypr/wallpapers ~/.config/hypr
+rm -rf ~/Imagens/Wallpapers
+cp -rf .rice/Wallpapers ~/Imagens/Wallpapers
 
 cp -rf .rice/.local/* ~/.local/
 mkdir -p ~/.icons

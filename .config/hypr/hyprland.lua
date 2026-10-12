@@ -129,34 +129,6 @@ hl.bind(mainMod .. " + S", hl.dsp.focus({ workspace = "r+1" }))
 hl.bind(mainMod .. " + D", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + A", hl.dsp.focus({ direction = "left" }))
 
-hl.bind(mainMod .. " + SHIFT + tab", function()
-    local layouts = { "scrolling", "dwindle", "master", "monocle" }
-    local workspace = hl.get_active_workspace()
-    if hl.get_active_special_workspace() then
-        workspace = hl.get_active_special_workspace()
-    end
-
-    local next_layout = "dwindle"
-
-    if not workspace then
-        return
-    end
-
-    for i = 1, #layouts do
-        if layouts[i] == workspace.tiled_layout then
-            local next_layout_idx = (i % #layouts) + 1
-            next_layout = layouts[next_layout_idx]
-            break
-        end
-    end
-
-    if workspace.special then
-        hl.workspace_rule({ workspace = tostring(workspace.name), layout = next_layout })
-    else
-        hl.workspace_rule({ workspace = "name:" .. tostring(workspace.name), layout = next_layout })
-    end
-end)
-
 hl.bind(mainMod .. " + SPACE", function()
     local window = hl.get_active_window()
     if not window then
@@ -171,7 +143,7 @@ end, { release = true, description = "Switch focus between tiled and floating wi
 for i = 1, 10 do
     local key = i % 10 -- 10 maps to key 0
     hl.bind(mainMod .. " + " .. key, hl.dsp.focus({ workspace = i }))
-    hl.bind(mainMod .. " + SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
+    hl.bind(mainMod .. " + SPACE + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 
 hl.bind(mainMod .. " + CTRL + 1", hl.dsp.workspace.toggle_special("mpv"))

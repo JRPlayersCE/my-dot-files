@@ -22,3 +22,7 @@ mpv
 ddcutil
 brightnessctl
 playerctl
+discord
+pavucontrol
+godot
+blender
