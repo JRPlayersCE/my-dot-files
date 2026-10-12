@@ -39,9 +39,10 @@ local menu = "rofi -show drun"
 local open_waypaper = "killall waypaper; waypaper --zen-mode"
 
 hl.on("hyprland.start", function()
-    hl.exec_cmd("waypaper --restore")
-    hl.exec_cmd("discord")
-    hl.exec_cmd("waybar")
+    local autostart = require("./autostart.lua")
+    for _, cmd in pairs(autostart) do
+        hl.exec_cmd(cmd)
+    end
 end)
 
 hl.env("XCURSOR_THEME", "everforest-cursors")
@@ -95,10 +96,6 @@ hl.config({
     cursor = {
         no_hardware_cursors = true,
         no_warps = true,
-    },
-
-    xwayland = {
-        create_abstract_socket = true,
     },
 })
 
