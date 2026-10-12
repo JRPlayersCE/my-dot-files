@@ -64,6 +64,7 @@ hl.config({
     },
     scrolling = {
         fullscreen_on_one_column = false,
+        column_width = 0.5,
         focus_fit_method = 0,
         direction = "right"
     },
@@ -142,10 +143,18 @@ end
 
 hl.bind(mainMod .. " + CTRL + 1", hl.dsp.workspace.toggle_special("mpv"))
 
+local function swapWindow(direction)
+    return function()
+        hl.dispatch(hl.dsp.window.fullscreen({ mode = "fullscreen", action = "unset" }))
+        hl.dispatch(hl.dsp.window.fullscreen({ mode = "maximized", action = "unset" }))
+        hl.dispatch(hl.dsp.window.swap({ direction = direction }))
+    end
+end
+
 hl.bind(mainMod .. " + SPACE + W", hl.dsp.window.move({ workspace = "r-1" }))
 hl.bind(mainMod .. " + SPACE + S", hl.dsp.window.move({ workspace = "r+1" }))
-hl.bind(mainMod .. " + SPACE + A", hl.dsp.window.swap({ direction = "left" }))
-hl.bind(mainMod .. " + SPACE + D", hl.dsp.window.swap({ direction = "right" }))
+hl.bind(mainMod .. " + SPACE + A", swapWindow("left"))
+hl.bind(mainMod .. " + SPACE + D", swapWindow("right"))
 hl.bind(mainMod .. " + SPACE + X", function()
     hl.dispatch(hl.dsp.window.fullscreen({ action = "set" }))
     hl.dispatch(hl.dsp.window.fullscreen({ action = "unset" }))
