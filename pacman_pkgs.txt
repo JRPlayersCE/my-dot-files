@@ -15,7 +15,6 @@ nautilus
 yazi
 gnome-disk-utility
 gnome-text-editor
-flameshot
 cava
 waybar
 mpv
@@ -27,3 +26,7 @@ pavucontrol
 godot
 blender
 fuse
+yt-dlp
+uv
+grim
+slurp
