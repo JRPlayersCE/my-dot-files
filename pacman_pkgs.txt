@@ -30,3 +30,4 @@ yt-dlp
 uv
 grim
 slurp
+ffmpeg
