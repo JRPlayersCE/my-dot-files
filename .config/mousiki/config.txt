@@ -57,7 +57,7 @@ Visualizer=true
 ##             PANEL 3: ANIMATION
 ##-------------------------------------------
 
-VisualizerFluidity=1
+VisualizerFluidity=10
 ## 1 to 10
 WaveformStyle=raw
 ## raw , smooth
@@ -71,7 +71,7 @@ VisualizerViscosity=0
 ## 1 to 10
 LyricsAlignment=center
 ## center , left , right
-LyricsAnimation=word by word
+LyricsAnimation=letter by letter
 ## full , word by word , line by line , letter by letter
 ## active line only , active word only
 
@@ -185,6 +185,8 @@ HKeyCheatsheet="?"
 ##-------------------------------------------
 
 ClassTextAboutApp= {
+
+
 
 
 
