@@ -35,8 +35,8 @@ local terminal = root_terminal .. " fish"
 local system_monitor = terminal .. " -C 'btop'"
 local fileManager = terminal .. " -C 'y'"
 local browser = "flatpak run app.zen_browser.zen"
-local menu = "rofi -show drun"
-local open_waypaper = "killall waypaper; waypaper --zen-mode"
+local menu = "noctalia msg panel-toggle launcher"
+local change_wallpaper = "noctalia msg panel-toggle wallpaper"
 
 hl.on("hyprland.start", function()
     local autostart = require("./autostart.lua")
@@ -64,7 +64,7 @@ hl.config({
     },
     scrolling = {
         fullscreen_on_one_column = false,
-        column_width = 0.5,
+        column_width = 0.49,
         focus_fit_method = 0,
         direction = "right"
     },
@@ -115,7 +115,7 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
-hl.bind(mainMod .. " + TAB", hl.dsp.exec_cmd(open_waypaper))
+hl.bind(mainMod .. " + TAB", hl.dsp.exec_cmd(change_wallpaper))
 hl.bind("CTRL + SHIFT + ESCAPE", hl.dsp.exec_cmd(system_monitor))
 hl.bind("CTRL + SHIFT + S", hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))
 
