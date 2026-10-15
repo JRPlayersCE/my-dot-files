@@ -117,7 +117,7 @@ hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + TAB", hl.dsp.exec_cmd(change_wallpaper))
 hl.bind("CTRL + SHIFT + ESCAPE", hl.dsp.exec_cmd(system_monitor))
-hl.bind("CTRL + SHIFT + S", hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))
+hl.bind("CTRL + SHIFT + S", hl.dsp.exec_cmd('noctalia msg screenshot-region'))
 
 hl.bind(mainMod .. " + W", hl.dsp.focus({ workspace = "r-1" }))
 hl.bind(mainMod .. " + S", hl.dsp.focus({ workspace = "r+1" }))

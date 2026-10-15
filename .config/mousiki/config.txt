@@ -61,7 +61,7 @@ VisualizerFluidity=10
 ## 1 to 10
 WaveformStyle=raw
 ## raw , smooth
-DiskRotationSpeed=0.01
+DiskRotationSpeed=0.5
 ## 0.01x to 1.00x
 PlaybackMode=shuffle
 ## list , loop , shuffle , stop , repeat queue
@@ -174,9 +174,9 @@ HKeyClearFilter="c"
 HKeyQuit="q"
 HKeyResetPreference="e"
 HKeyDownloadStream="y"
-HKeyRetryLyrics="l"
-HKeyConsole="t"
 HKeyRefreshUi="k"
+HKeyConsole="t"
+HKeyRetryLyrics="l"
 HKeyToggleMute="x"
 HKeyCheatsheet="?"
 
@@ -185,6 +185,7 @@ HKeyCheatsheet="?"
 ##-------------------------------------------
 
 ClassTextAboutApp= {
+
 
 
 
