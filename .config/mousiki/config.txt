@@ -57,11 +57,11 @@ Visualizer=true
 ##             PANEL 3: ANIMATION
 ##-------------------------------------------
 
-VisualizerFluidity=10
+VisualizerFluidity=1
 ## 1 to 10
 WaveformStyle=raw
 ## raw , smooth
-DiskRotationSpeed=0.5
+DiskRotationSpeed=0.01
 ## 0.01x to 1.00x
 PlaybackMode=shuffle
 ## list , loop , shuffle , stop , repeat queue
@@ -174,9 +174,9 @@ HKeyClearFilter="c"
 HKeyQuit="q"
 HKeyResetPreference="e"
 HKeyDownloadStream="y"
-HKeyRefreshUi="k"
-HKeyConsole="t"
 HKeyRetryLyrics="l"
+HKeyConsole="t"
+HKeyRefreshUi="k"
 HKeyToggleMute="x"
 HKeyCheatsheet="?"
 
@@ -185,7 +185,6 @@ HKeyCheatsheet="?"
 ##-------------------------------------------
 
 ClassTextAboutApp= {
-
 
 
 
