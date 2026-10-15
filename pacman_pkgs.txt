@@ -31,3 +31,4 @@ uv
 grim
 slurp
 ffmpeg
+librewolf
