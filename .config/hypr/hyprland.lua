@@ -35,8 +35,8 @@ local terminal = root_terminal .. " fish"
 local system_monitor = terminal .. " -C 'btop'"
 local fileManager = terminal .. " -C 'y'"
 local browser = "flatpak run app.zen_browser.zen"
-local menu = "rofi -show drun"
-local open_waypaper = "killall waypaper; waypaper --zen-mode"
+local menu = "noctalia msg panel-toggle launcher"
+local change_wallpaper = "noctalia msg panel-toggle wallpaper"
 
 hl.on("hyprland.start", function()
     local autostart = require("./autostart.lua")
@@ -64,7 +64,7 @@ hl.config({
     },
     scrolling = {
         fullscreen_on_one_column = false,
-        column_width = 0.5,
+        column_width = 0.49,
         focus_fit_method = 0,
         direction = "right"
     },
@@ -115,9 +115,9 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
-hl.bind(mainMod .. " + TAB", hl.dsp.exec_cmd(open_waypaper))
+hl.bind(mainMod .. " + TAB", hl.dsp.exec_cmd(change_wallpaper))
 hl.bind("CTRL + SHIFT + ESCAPE", hl.dsp.exec_cmd(system_monitor))
-hl.bind("CTRL + SHIFT + S", hl.dsp.exec_cmd('grim -g "$(slurp)" - | wl-copy'))
+hl.bind("CTRL + SHIFT + S", hl.dsp.exec_cmd('noctalia msg screenshot-region'))
 
 hl.bind(mainMod .. " + W", hl.dsp.focus({ workspace = "r-1" }))
 hl.bind(mainMod .. " + S", hl.dsp.focus({ workspace = "r+1" }))
@@ -155,10 +155,6 @@ hl.bind(mainMod .. " + SPACE + W", hl.dsp.window.move({ workspace = "r-1" }))
 hl.bind(mainMod .. " + SPACE + S", hl.dsp.window.move({ workspace = "r+1" }))
 hl.bind(mainMod .. " + SPACE + A", swapWindow("left"))
 hl.bind(mainMod .. " + SPACE + D", swapWindow("right"))
-hl.bind(mainMod .. " + SPACE + X", function()
-    hl.dispatch(hl.dsp.window.fullscreen({ action = "set" }))
-    hl.dispatch(hl.dsp.window.fullscreen({ action = "unset" }))
-end)
 
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true, transparent = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })

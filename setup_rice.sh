@@ -12,7 +12,4 @@ cp -rf .rice/.local/* ~/.local/
 mkdir -p ~/.icons
 sudo cp -rf .rice/.icons/* ~/.icons/
 
-killall -q waybar cava
-nohup waybar > /dev/null 2>&1 &
-
 echo 'The Rice is done!'
