@@ -20,7 +20,7 @@ hl.monitor({
     output = "desc: UGD CD120FH 20210617",
     mode = "preferred",
     position = "auto",
-    scale = "1.5",
+    scale = "1",
 })
 
 hl.monitor({
