@@ -1,5 +1,5 @@
 org.vinegarhq.Vinegar
 com.github.tchx84.Flatseal
 com.ktechpit.whatsie
-space.bigrat.mocktail
+org.vinegarhq.Sober
 it.mijorus.gearlever
