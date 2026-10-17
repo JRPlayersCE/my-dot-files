@@ -1,9 +1,0 @@
-#!/bin/bash
-
-# 1. Muda para o TTY 2
-sudo chvt 2
-sleep 1
-
-# 2. Usa o openvt para rodar o cinnamon-session diretamente no TTY 2
-# O sudo -u roda como você, e o openvt -c 2 joga a execução para o TTY 2
-sudo -u ray openvt -c 2 -s -- env DISPLAY=:1 cinnamon-session
