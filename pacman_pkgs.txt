@@ -27,3 +27,6 @@ ffmpeg
 noctalia
 wine
 librewolf
+cinnamon
+flameshot
+rofi
