@@ -45,16 +45,6 @@ hl.window_rule({
 })
 
 hl.window_rule({
-    name = "flameshot-fix",
-    match = {
-        class = "flameshot",
-    },
-
-    fullscreen = true,
-    no_anim = true,
-})
-
-hl.window_rule({
     name = "mpv-gui",
     match = {
         class = "mpv",
@@ -75,16 +65,4 @@ hl.window_rule({
 
     size = "monitor_w/3 monitor_h /2",
     float = true,
-})
-
-hl.window_rule({
-    name = "waypaper-good",
-    match = {
-        class = "waypaper",
-    },
-
-    workspace = "special:waypaper-gui",
-    pin = true,
-    fullscreen = true,
-    opacity = 0.5,
 })
