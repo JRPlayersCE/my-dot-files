@@ -1,4 +1,3 @@
-zed
 ttf-jetbrains-mono-nerd
 ttf-nerd-fonts-symbols
 wl-clipboard
@@ -30,3 +29,4 @@ librewolf
 cinnamon
 flameshot
 rofi
+code

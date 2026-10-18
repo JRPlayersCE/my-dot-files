@@ -1,7 +1,7 @@
 #
 # ~/.bashrc
 #
-export EDITOR="zeditor"
+export EDITOR="code"
 export PATH="$PATH:$HOME/.rokit/bin"
 export PATH="$PATH:$HOME/.local/bin"
 
