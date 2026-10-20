@@ -30,3 +30,5 @@ cinnamon
 flameshot
 rofi
 code
+fd
+nvim
