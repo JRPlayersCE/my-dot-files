@@ -149,8 +149,8 @@ hl.bind(mainMod .. " + SPACE + D", hl.dsp.window.swap({ direction = "right" }))
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true, transparent = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
-hl.bind(mainMod .. " + B + prior", hl.dsp.exec_cmd("ddcutil setvcp 10 + 20"), { repeating = true })
-hl.bind(mainMod .. " + B + next", hl.dsp.exec_cmd("ddcutil setvcp 10 - 20"), { repeating = true })
+hl.bind(mainMod .. " + B + prior", hl.dsp.exec_cmd("ddcutil setvcp 10 + 20"))
+hl.bind(mainMod .. " + B + next", hl.dsp.exec_cmd("ddcutil setvcp 10 - 20"))
 
 hl.bind(
 	"XF86AudioRaiseVolume",
