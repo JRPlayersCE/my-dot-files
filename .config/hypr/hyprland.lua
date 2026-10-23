@@ -34,6 +34,7 @@ local root_terminal = "kitty"
 local terminal = root_terminal .. " fish"
 local system_monitor = terminal .. " -C 'btop'"
 local fileManager = terminal .. " -C 'y'"
+local browser = "librewolf"
 local menu = "noctalia msg panel-toggle launcher"
 local change_wallpaper = "noctalia msg panel-toggle wallpaper"
 
@@ -63,7 +64,6 @@ hl.config({
 	},
 	scrolling = {
 		fullscreen_on_one_column = false,
-		column_width = 0.49,
 		focus_fit_method = 0,
 		direction = "right",
 	},
@@ -76,7 +76,6 @@ hl.config({
 		kb_rules = "",
 
 		follow_mouse = false,
-		float_switch_override_focus = 0,
 
 		accel_profile = "flat",
 		sensitivity = 0, -- -1.0 - 1.0, 0 means no modification.
@@ -111,6 +110,7 @@ hl.bind(
 
 hl.bind(mainMod .. " + X", hl.dsp.window.fullscreen({ action = "toggle", mode = "maximized" }))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
+hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ action = "toggle" }))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
@@ -141,26 +141,16 @@ for i = 1, 10 do
 	hl.bind(mainMod .. " + SPACE + " .. key, hl.dsp.window.move({ workspace = i }))
 end
 
-hl.bind(mainMod .. " + CTRL + 1", hl.dsp.workspace.toggle_special("mpv"))
-
-local function swapWindow(direction)
-	return function()
-		hl.dispatch(hl.dsp.window.fullscreen({ mode = "fullscreen", action = "unset" }))
-		hl.dispatch(hl.dsp.window.fullscreen({ mode = "maximized", action = "unset" }))
-		hl.dispatch(hl.dsp.window.swap({ direction = direction }))
-	end
-end
-
 hl.bind(mainMod .. " + SPACE + W", hl.dsp.window.move({ workspace = "r-1" }))
 hl.bind(mainMod .. " + SPACE + S", hl.dsp.window.move({ workspace = "r+1" }))
-hl.bind(mainMod .. " + SPACE + A", swapWindow("left"))
-hl.bind(mainMod .. " + SPACE + D", swapWindow("right"))
+hl.bind(mainMod .. " + SPACE + A", hl.dsp.window.swap({ direction = "left" }))
+hl.bind(mainMod .. " + SPACE + D", hl.dsp.window.swap({ direction = "right" }))
 
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true, transparent = true })
 hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true })
 
-hl.bind(mainMod .. " + B + prior", hl.dsp.exec_cmd("ddcutil setvcp 10 + 20"))
-hl.bind(mainMod .. " + B + next", hl.dsp.exec_cmd("ddcutil setvcp 10 - 20"))
+hl.bind(mainMod .. " + B + prior", hl.dsp.exec_cmd("ddcutil setvcp 10 + 20"), { repeating = true })
+hl.bind(mainMod .. " + B + next", hl.dsp.exec_cmd("ddcutil setvcp 10 - 20"), { repeating = true })
 
 hl.bind(
 	"XF86AudioRaiseVolume",
@@ -190,10 +180,5 @@ hl.bind("XF86AudioNext", hl.dsp.exec_cmd("playerctl next"), { locked = true })
 hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true })
-
-hl.workspace_rule({
-	workspace = "special:mpv",
-	animation = "fade",
-})
 
 require("./window_rules.lua")
