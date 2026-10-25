@@ -1,6 +1,5 @@
 arronax
-everforest-gtk-theme-git
-everforest-icon-theme-git
 rokit-bin
 gdscript-formatter
 hyprland-git
+zapfast
