@@ -1,5 +1,4 @@
 arronax
 rokit-bin
-gdscript-formatter
-hyprland-git
-zapfast
+visual-studio-code-bin
+protonup-qt-bin

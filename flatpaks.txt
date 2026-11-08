@@ -2,3 +2,6 @@ org.vinegarhq.Vinegar
 com.github.tchx84.Flatseal
 org.vinegarhq.Sober
 it.mijorus.gearlever
+com.rtosta.zapzap
+org.kde.krita
+com.heroicgameslauncher.hgl
