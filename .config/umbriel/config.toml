@@ -3,7 +3,9 @@
 # ==============================================================================
 
 [include]
-files = []
+files = [
+  "/usr/share/umbriel/effects/border/pulse/effect.toml",
+]
 
 [include.optional]
 files = ["noctalia.toml"]
@@ -13,7 +15,6 @@ files = ["noctalia.toml"]
 # ==============================================================================
 [general]
 autostart = [
-    "mprisence",
     "noctalia",
     "discord",
     "flatpak run com.rtosta.zapzap"
@@ -30,8 +31,21 @@ transform = "normal"
 # ==============================================================================
 # Aparência
 # ==============================================================================
+[appearance]
+corner_radius = 24
+
 [appearance.blur]
+enabled = true
+optimized = true
+passes = 2
 radius = 5
+noise = 0.02
+brightness = 0.9
+contrast = 0.9
+saturation = 1.1
+
+[effects]
+border = "pulse"
 
 [animation]
 enabled = true
@@ -111,10 +125,8 @@ accel_profile = "flat"
 # ==============================================================================
 [layout]
 mode = "scrolling"
-# extent_presets = [0.33333, 0.5, 0.667]
 
 [layout.scrolling]
-default_extent_fraction = 0.5
 center_focused = "always"
 
 # ==============================================================================
