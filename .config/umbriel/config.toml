@@ -1,0 +1,216 @@
+# ==============================================================================
+# Configuração do Umbriel (Corrigida sem chaves duplicadas)
+# ==============================================================================
+
+[include]
+files = []
+
+[include.optional]
+files = ["noctalia.toml"]
+
+# ==============================================================================
+# Geral
+# ==============================================================================
+[general]
+autostart = [
+    "mprisence",
+    "noctalia",
+    "discord",
+    "flatpak run com.rtosta.zapzap"
+]
+
+# ==============================================================================
+# Monitores / Outputs
+# ==============================================================================
+[output."LG Electronics LG ULTRAWIDE 0x0002C544"]
+mode = "2560x1080@74.991"
+scale = 1
+transform = "normal"
+
+# ==============================================================================
+# Aparência
+# ==============================================================================
+[appearance.blur]
+radius = 5
+
+[animation]
+enabled = true
+duration_ms = 150
+curve = "easeout"
+
+[animation.windows_in]
+enabled = true
+curve = "spring:1,900"
+style = "popin"
+scale = 0.1
+
+[animation.windows_out]
+enabled = true
+curve = "spring:1,1400"
+style = "popin"
+scale = 0.2
+
+[animation.windows_move]
+enabled = true
+curve = "spring:1,800"
+
+[animation.windows_resize]
+enabled = true
+curve = "spring:1,900"
+
+[animation.windows_opacity]
+enabled = true
+curve = "spring:1,900"
+
+[animation.workspaces]
+style = "slide"
+enabled = true
+curve = "spring:1,800"
+
+[animation.overview]
+enabled = true
+curve = "spring:1,800"
+workspace_curve = "spring:1,1000"
+
+[animation.scratchpad]
+enabled = true
+curve = "spring:1,800"
+dim = 0.8
+blur = false
+
+[animation.dialogs]
+enabled = true
+dim = 0.3
+
+[animation.border]
+enabled = true
+curve = "spring:1,900"
+
+[animation.dim_unfocused]
+enabled = false
+dim = 0.0
+
+[animation.layers]
+enabled = true
+
+# ==============================================================================
+# Entradas (Input)
+# ==============================================================================
+[input.keyboard]
+numlock_toggle = true
+
+[input.touchpad]
+tap = true
+natural_scroll = true
+
+[input.mouse]
+accel_profile = "flat"
+
+# ==============================================================================
+# Layout
+# ==============================================================================
+[layout]
+mode = "scrolling"
+# extent_presets = [0.33333, 0.5, 0.667]
+
+[layout.scrolling]
+default_extent_fraction = 0.5
+center_focused = "always"
+
+# ==============================================================================
+# Atalhos de Teclado (Keybinds)
+# ==============================================================================
+[keybinds]
+
+# Aplicações e Sessão
+"Mod+Q" = { action = "spawn kitty", repeat = false }
+"Mod+E" = { action = "spawn kitty fish -C 'y'", repeat = false }
+"Mod+Shift+E" = { action = "spawn nautilus", repeat = false }
+"Mod+R" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+B" = { action = "spawn librewolf", repeat = false }
+"Mod+Shift+L" = { action = "spawn swaylock", repeat = false }
+"Mod+Z" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+Escape" = "session-quit"
+"Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+
+# Controle de Áudio, Mídia e Brilho (via Noctalia)
+"XF86AudioRaiseVolume" = { action = "spawn noctalia msg volume-up", allow_when_locked = true }
+"XF86AudioLowerVolume" = { action = "spawn noctalia msg volume-down", allow_when_locked = true }
+"XF86AudioMute" = { action = "spawn noctalia msg volume-mute", allow_when_locked = true, repeat = false }
+"XF86AudioPlay" = { action = "spawn noctalia msg media toggle", allow_when_locked = true, repeat = false }
+"XF86AudioStop" = { action = "spawn noctalia msg media stop", allow_when_locked = true, repeat = false }
+"XF86AudioPrev" = { action = "spawn noctalia msg media previous", allow_when_locked = true }
+"XF86AudioNext" = { action = "spawn noctalia msg media next", allow_when_locked = true }
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down", allow_when_locked = true }
+
+# Captura de Tela (via Noctalia)
+"Ctrl+Shift+S" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+
+# Navegação e Foco de Janelas
+"Mod+A" = "window-focus-left"
+"Mod+S" = "window-focus-or-workspace-down"
+"Mod+W" = "window-focus-or-workspace-up"
+"Mod+D" = "window-focus-right"
+# "Mod+H" = "window-focus-left"
+# "Mod+J" = "window-focus-down"
+# "Mod+K" = "window-focus-up"
+# "Mod+L" = "window-focus-right"
+
+# Movimentação de Janelas/Colunas
+"Mod+Left" = "column-move-left"
+"Mod+Down" = "window-move-or-workspace-down"
+"Mod+Up" = "window-move-or-workspace-up"
+"Mod+Right" = "column-move-right"
+
+# Gerenciamento de Janelas e Layout
+"Mod+C" = { action = "window-close", repeat = false }
+"Mod+Tab" = { action = "overview-toggle", repeat = false }
+"Mod+V" = { action = "window-toggle-floating", repeat = false }
+"Mod+Space" = { action = "window-focus-switch-floating", repeat = false }
+"Mod+X" = { action = "window-toggle-maximize", repeat = false }
+"Mod+F" = { action = "window-toggle-fullscreen", repeat = false }
+# "Mod+W" = { action = "column-toggle-tabbed", repeat = false }
+
+# Redimensionamento
+"Mod+Minus" = "window-modify-primary-extent -0.1"
+"Mod+Equal" = "window-modify-primary-extent +0.1"
+
+# Agrupamento / Consumo de Janelas
+"Mod+Comma" = "window-consume-left"
+"Mod+Period" = "window-consume-right"
+"Mod+Ctrl+Comma" = "window-consume-from-left"
+"Mod+Ctrl+Period" = "window-consume-from-right"
+
+# Alternância de Workspaces
+"Mod+1" = "workspace-switch 1"
+"Mod+2" = "workspace-switch 2"
+"Mod+3" = "workspace-switch 3"
+"Mod+4" = "workspace-switch 4"
+"Mod+5" = "workspace-switch 5"
+"Mod+6" = "workspace-switch 6"
+"Mod+7" = "workspace-switch 7"
+"Mod+8" = "workspace-switch 8"
+"Mod+9" = "workspace-switch 9"
+
+"Mod+Shift+1" = "window-move-to-workspace 1"
+"Mod+Shift+2" = "window-move-to-workspace 2"
+"Mod+Shift+3" = "window-move-to-workspace 3"
+"Mod+Shift+4" = "window-move-to-workspace 4"
+"Mod+Shift+5" = "window-move-to-workspace 5"
+"Mod+Shift+6" = "window-move-to-workspace 6"
+"Mod+Shift+7" = "window-move-to-workspace 7"
+"Mod+Shift+8" = "window-move-to-workspace 8"
+"Mod+Shift+9" = "window-move-to-workspace 9"
+
+# ==============================================================================
+# Regras de Janelas (Window Rules)
+# ==============================================================================
+
+[[window_rule]]
+match.app_id = "^libreoffice$"
+match.title = "^Picture-in-Picture$"
+default_floating = true
+
+[[window_rule]]
+match.app_id = "^dev.noctalia.Noctalia$"
