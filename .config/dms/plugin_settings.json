@@ -1,0 +1,14 @@
+{
+  "quickCapture": {
+    "enabled": false
+  },
+  "emojiLauncher": {
+    "enabled": true
+  },
+  "musicTheme": {
+    "enabled": true,
+    "matugenScheme": "scheme-tonal-spot",
+    "holdMs": "-1",
+    "debounceMs": "250"
+  }
+}
