@@ -1,9 +1,26 @@
 {
   "lockfileVersion": 1,
   "plugins": {
+    "audioFx": {
+      "repo": "https://github.com/satoshoe-dev/dms-audiofx",
+      "commit": "095997dbc4a57c1e11d6936e5f9135b1d8d9bc75"
+    },
     "emojiLauncher": {
       "repo": "https://github.com/devnullvoid/dms-emoji-launcher",
       "commit": "cd7bbba76c0d9b8da65337de5125659846e1ce5c"
+    },
+    "musicTheme": {
+      "repo": "https://github.com/felipeadeildo/dms-music-theme",
+      "commit": "70a916991118f2727c36c688478b990c1ea64d46"
+    },
+    "persona5Calendar": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "persona5Calendar",
+      "commit": "beda168415a328b399c48d1ba2125af620d843ee"
+    },
+    "pureLyricsPlus": {
+      "repo": "https://github.com/lung595/pureLyrics",
+      "commit": "2a251f16ac1662baffb1fc38f01f15e83202964e"
     }
   }
 }

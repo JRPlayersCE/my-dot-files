@@ -10,5 +10,83 @@
     "matugenScheme": "scheme-tonal-spot",
     "holdMs": "-1",
     "debounceMs": "250"
+  },
+  "audioFx": {
+    "enabled": true,
+    "colorChoice": "primary",
+    "fgOpacity": 100,
+    "sensitivity": 160,
+    "noiseReduction": 0,
+    "onlyWhilePlaying": true,
+    "idleSeconds": 5,
+    "glowOn": true,
+    "glowIdle": "off",
+    "glowColor": "image",
+    "discTurn": 10,
+    "discForm": "glow",
+    "discOpacity": 100,
+    "discBars": 90,
+    "discAmp": 200,
+    "discRing": 5,
+    "edge": "left",
+    "depth": 600,
+    "form": "wave",
+    "sideInset": 0,
+    "smoothing": 4,
+    "bgOpacity": 0,
+    "frameRate": 60,
+    "glowStrength": 300,
+    "glowBloom": 300,
+    "glowThreshold": 15,
+    "discTint": 0,
+    "bands": 56,
+    "taperWidth": 15,
+    "lineWidth": 2,
+    "glowMode": "sync",
+    "glowColors": "all",
+    "glowFps": 60,
+    "taper": false
+  },
+  "waywallenTheme": {
+    "enabled": true
+  },
+  "depthscape": {
+    "enabled": true,
+    "lastOutputs": {
+      "HDMI-A-1": {
+        "wallpaper": "/home/ray/Imagens/Wallpapers/ultrakill/v1-ascending.png",
+        "parametersKey": "d2m1:small:0.3000:0.0800",
+        "maskPath": "/home/ray/.config/dms/plugins/depthscape/.data/cache/masks/f23fc19b57077f58c4a66b0ea225895044de647b4c9699bdca40ec56b232b219-afb6a5c28f3b6bf1-d2-i518-m1-t0.3000-f0.0800.png",
+        "bbox": [
+          421,
+          472,
+          1497,
+          1079
+        ],
+        "width": 1920,
+        "height": 1080,
+        "palettePath": "/home/ray/.config/dms/plugins/depthscape/.data/cache/palettes/f23fc19b57077f58c4a66b0ea225895044de647b4c9699bdca40ec56b232b219-p2.json"
+      }
+    }
+  },
+  "dmsThemeSync": {
+    "enabled": true,
+    "folderColorBaseThemeDark": "",
+    "folderColorBaseThemeLight": "",
+    "folderColorBaseTheme": ""
+  },
+  "lyricsOnPanel": {
+    "enabled": true
+  },
+  "pureLyricsPlus": {
+    "enabled": true
+  },
+  "windowFx": {
+    "enabled": true,
+    "kind": "glitch",
+    "openKind": "pixel",
+    "glow": true,
+    "duration": 1266,
+    "openDuration": 1255
   }
 }

@@ -1,0 +1,951 @@
+{
+  "version": 1,
+  "name": "Padrão",
+  "groups": [
+    "colors",
+    "wallpaper",
+    "dark_mode",
+    "app_theming",
+    "interface_style",
+    "shadows",
+    "bar",
+    "frame",
+    "dock",
+    "desktop_widgets",
+    "control_center",
+    "dashboard",
+    "compositor",
+    "displays",
+    "fonts_motion",
+    "icons",
+    "cursor",
+    "date_time",
+    "weather",
+    "lock_screen",
+    "launcher",
+    "notifications",
+    "osd",
+    "sound_media",
+    "plugins",
+    "general"
+  ],
+  "sync": true,
+  "configVersion": 52,
+  "sessionConfigVersion": 8,
+  "settings": {
+    "currentThemeName": "dynamic",
+    "currentThemeCategory": "dynamic",
+    "matugenSpec": "dms",
+    "wallpaperBackgroundColorMode": "surface",
+    "blurWallpaperOnOverview": true,
+    "terminalPalette": "high",
+    "matugenTemplateMangowc": false,
+    "matugenTemplateQt5ct": false,
+    "matugenTemplateQt6ct": false,
+    "matugenTemplateFcitx5": false,
+    "matugenTemplateQtengine": false,
+    "matugenTemplatePywalfox": false,
+    "matugenTemplateZenBrowser": false,
+    "matugenTemplateVesktop": false,
+    "matugenTemplateEquicord": false,
+    "matugenTemplateBetterDiscord": false,
+    "matugenTemplateEquibop": false,
+    "matugenBrowserProfiles": true,
+    "matugenTemplateGhostty": false,
+    "matugenTemplateFoot": false,
+    "matugenTemplateAlacritty": false,
+    "matugenTemplateWezterm": false,
+    "matugenTemplateDgop": false,
+    "matugenTemplateVscode": false,
+    "matugenTemplateEmacs": false,
+    "switchStateIcons": true,
+    "blurBorderEnabled": true,
+    "blurBorderColor": "primary",
+    "blurBorderOpacity": 0.16,
+    "popupTransparency": 0.5,
+    "widgetColorMode": "colorful",
+    "blurEnabled": true,
+    "foregroundLayerTransparency": 0.45,
+    "modalDarkenBackground": false,
+    "m3ElevationIntensity": 100,
+    "m3ElevationOpacity": 20,
+    "m3ElevationColorMode": "primary",
+    "m3ElevationLightDirection": "autoBar",
+    "barConfigs": [
+      {
+        "id": "default",
+        "name": "Main Bar",
+        "enabled": true,
+        "position": 0,
+        "screenPreferences": [
+          "all"
+        ],
+        "showOnLastDisplay": true,
+        "leftWidgets": [
+          {
+            "id": "launcherButton",
+            "enabled": true,
+            "launcherLogoMode": "apps",
+            "overflowMode": "section"
+          },
+          "workspaceSwitcher",
+          {
+            "enabled": true,
+            "id": "sysmon",
+            "popout": "processes",
+            "metrics": [
+              {
+                "device": "cpu",
+                "vals": [
+                  "usage"
+                ]
+              }
+            ]
+          },
+          {
+            "enabled": true,
+            "id": "sysmon",
+            "popout": "processes",
+            "metrics": [
+              {
+                "device": "memory",
+                "vals": [
+                  "used"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "runningApps",
+            "enabled": true
+          }
+        ],
+        "centerWidgets": [
+          "music",
+          "clock",
+          "weather"
+        ],
+        "rightWidgets": [
+          {
+            "id": "systemTray",
+            "enabled": true
+          },
+          {
+            "id": "clipboard",
+            "enabled": false
+          },
+          {
+            "id": "notificationButton",
+            "enabled": false
+          },
+          {
+            "id": "battery",
+            "enabled": false
+          },
+          {
+            "id": "controlCenterButton",
+            "enabled": true,
+            "showMicIcon": true,
+            "showBrightnessIcon": true,
+            "showDoNotDisturbIcon": false,
+            "showAudioPercent": true,
+            "showBrightnessPercent": true,
+            "showMicPercent": true
+          }
+        ],
+        "spacing": 4,
+        "innerPadding": 2,
+        "barInsetPadding": 14,
+        "barLengthPadding": 0,
+        "barLengthMode": "full",
+        "barLengthPercent": 80,
+        "bottomGap": 0,
+        "attachToScreenEdge": false,
+        "followInterfaceStyle": true,
+        "transparency": 1,
+        "surfaceColor": "default",
+        "surfaceCustomColor": "#6750A4",
+        "widgetFollowInterfaceStyle": true,
+        "widgetTransparency": 1,
+        "squareCorners": false,
+        "noBackground": false,
+        "widgetStyle": "segments",
+        "maximizeWidgetIcons": false,
+        "maximizeWidgetText": false,
+        "widgetPadding": 8,
+        "batteryColorMode": "lowcharging",
+        "gothCornersEnabled": false,
+        "gothCornerRadiusOverride": false,
+        "gothCornerRadiusValue": 12,
+        "borderEnabled": false,
+        "borderColor": "surfaceText",
+        "borderOpacity": 1,
+        "borderThickness": 1,
+        "widgetOutlineEnabled": false,
+        "widgetOutlineColor": "primary",
+        "widgetOutlineOpacity": 1,
+        "widgetOutlineThickness": 1,
+        "fontScale": 1,
+        "iconScale": 1,
+        "autoHide": false,
+        "autoHideStrict": false,
+        "autoHideDelay": 250,
+        "showOnWindowsOpen": false,
+        "openOnOverview": false,
+        "visible": true,
+        "popupGapsAuto": true,
+        "popupGapsManual": 4,
+        "maximizeDetection": true,
+        "useOverlayLayer": false,
+        "hideOnFullscreen": false,
+        "scrollEnabled": true,
+        "scrollXBehavior": "focusWindow",
+        "scrollYBehavior": "workspace",
+        "middleClickAction": "none",
+        "rightClickAction": "none",
+        "clickActionFollowMouse": false,
+        "shadowIntensity": 0,
+        "shadowOpacity": 60,
+        "shadowColorMode": "default",
+        "shadowCustomColor": "#000000",
+        "shadowDirectionMode": "inherit",
+        "shadowDirection": "top",
+        "clickThrough": false,
+        "hoverPopouts": false,
+        "hoverPopoutDelay": 150,
+        "island": true,
+        "dot": false,
+        "islandPalette": "default",
+        "islandSatellitePosition": "edges",
+        "islandSatelliteBackground": false,
+        "islandFloating": false,
+        "islandPlacement": "edge",
+        "islandNotch": true,
+        "islandAlongOffset": 0,
+        "islandRouteLauncher": "follow",
+        "islandHoverOpenDelay": 0,
+        "islandHoverCloseDelay": 0,
+        "islandMediaClockVisible": true,
+        "islandMediaLyrics": true,
+        "islandSpringDamping": 49,
+        "islandSpringMass": 1,
+        "islandHomeLayout": [
+          {
+            "id": "workspaces",
+            "enabled": false
+          },
+          {
+            "id": "media",
+            "enabled": true
+          },
+          {
+            "id": "clock",
+            "enabled": true
+          },
+          {
+            "id": "weather",
+            "enabled": false
+          },
+          {
+            "id": "status",
+            "enabled": false
+          },
+          {
+            "id": "volume",
+            "enabled": false
+          },
+          {
+            "id": "brightness",
+            "enabled": false
+          },
+          {
+            "id": "notifications",
+            "enabled": true
+          },
+          {
+            "id": "privacy",
+            "enabled": true
+          },
+          {
+            "id": "keyboardLayout",
+            "enabled": false
+          },
+          {
+            "id": "tray",
+            "enabled": false
+          }
+        ],
+        "islandRouteMedia": "island",
+        "islandDashTabs": true,
+        "islandMediaAutoSwitch": false,
+        "islandInteractionMode": "click",
+        "islandRouteDash": "follow",
+        "islandRouteWeather": "island",
+        "islandRouteWallpaper": "island",
+        "islandSharedRouting": "normal",
+        "islandHighContrast": false,
+        "islandCompactThickness": 38,
+        "islandHomeCompactTight": false,
+        "islandSatelliteGap": 12,
+        "islandSpringStiffness": 600
+      },
+      {
+        "id": "dot1797205574643",
+        "name": "Dot",
+        "enabled": false,
+        "position": 0,
+        "screenPreferences": [
+          "all"
+        ],
+        "showOnLastDisplay": true,
+        "leftWidgets": [
+          "launcherButton",
+          "workspaceSwitcher",
+          "focusedWindow"
+        ],
+        "centerWidgets": [
+          "music",
+          "clock",
+          "weather"
+        ],
+        "rightWidgets": [
+          "systemTray",
+          "clipboard",
+          {
+            "enabled": true,
+            "id": "sysmon",
+            "popout": "processes",
+            "metrics": [
+              {
+                "device": "cpu",
+                "vals": [
+                  "usage"
+                ]
+              }
+            ]
+          },
+          {
+            "enabled": true,
+            "id": "sysmon",
+            "popout": "processes",
+            "metrics": [
+              {
+                "device": "memory",
+                "vals": [
+                  "used"
+                ]
+              }
+            ]
+          },
+          "notificationButton",
+          "battery",
+          "controlCenterButton"
+        ],
+        "spacing": 4,
+        "innerPadding": 2,
+        "barInsetPadding": -1,
+        "barLengthPadding": 0,
+        "barLengthMode": "full",
+        "barLengthPercent": 80,
+        "bottomGap": 0,
+        "attachToScreenEdge": false,
+        "followInterfaceStyle": false,
+        "transparency": 0.5,
+        "surfaceColor": "default",
+        "surfaceCustomColor": "#6750A4",
+        "widgetFollowInterfaceStyle": true,
+        "widgetTransparency": 1,
+        "squareCorners": false,
+        "noBackground": false,
+        "widgetStyle": "segments",
+        "maximizeWidgetIcons": false,
+        "maximizeWidgetText": false,
+        "widgetPadding": 8,
+        "batteryColorMode": "lowcharging",
+        "gothCornersEnabled": false,
+        "gothCornerRadiusOverride": false,
+        "gothCornerRadiusValue": 12,
+        "borderEnabled": false,
+        "borderColor": "surfaceText",
+        "borderOpacity": 1,
+        "borderThickness": 1,
+        "widgetOutlineEnabled": false,
+        "widgetOutlineColor": "primary",
+        "widgetOutlineOpacity": 1,
+        "widgetOutlineThickness": 1,
+        "fontScale": 1,
+        "iconScale": 1,
+        "autoHide": false,
+        "autoHideStrict": false,
+        "autoHideDelay": 250,
+        "showOnWindowsOpen": false,
+        "openOnOverview": false,
+        "visible": true,
+        "popupGapsAuto": true,
+        "popupGapsManual": 4,
+        "maximizeDetection": true,
+        "useOverlayLayer": false,
+        "hideOnFullscreen": false,
+        "scrollEnabled": true,
+        "scrollXBehavior": "focusWindow",
+        "scrollYBehavior": "workspace",
+        "middleClickAction": "none",
+        "rightClickAction": "none",
+        "clickActionFollowMouse": false,
+        "shadowIntensity": 0,
+        "shadowOpacity": 60,
+        "shadowColorMode": "default",
+        "shadowCustomColor": "#000000",
+        "shadowDirectionMode": "inherit",
+        "shadowDirection": "top",
+        "clickThrough": false,
+        "hoverPopouts": false,
+        "hoverPopoutDelay": 150,
+        "island": false,
+        "dot": true,
+        "islandPalette": "default",
+        "islandSatellitePosition": "edges",
+        "islandSatelliteBackground": false,
+        "islandFreeIconMode": "icon",
+        "islandCompactThickness": 38,
+        "islandSatelliteGap": 12
+      }
+    ],
+    "dockConfigs": [
+      {
+        "id": "dock",
+        "name": "Dock",
+        "enabled": false,
+        "screenPreferences": [
+          "all"
+        ],
+        "showOnLastDisplay": true,
+        "position": 1,
+        "mode": "compact",
+        "middleClickAction": "close",
+        "taskbarAlign": "center",
+        "widgetExpansion": "popout",
+        "iconSize": 42,
+        "spacing": 8,
+        "itemSpacing": 8,
+        "margin": 8,
+        "notch": false,
+        "bottomGap": 0,
+        "transparency": 1,
+        "followInterfaceStyle": true,
+        "autoHide": false,
+        "smartAutoHide": false,
+        "useOverlayLayer": false,
+        "editOnRightClick": false,
+        "showEditWidgetsInContextMenu": true,
+        "showOnFullscreen": false,
+        "openOnOverview": false,
+        "groupByApp": false,
+        "separatePinnedAndRunningApps": false,
+        "showRunningApps": true,
+        "restoreSpecialWorkspaceOnClick": false,
+        "isolateDisplays": false,
+        "indicatorStyle": "circle",
+        "borderEnabled": false,
+        "borderColor": "surfaceText",
+        "borderOpacity": 1,
+        "borderThickness": 1,
+        "launcherEnabled": true,
+        "launcherLogoMode": "os",
+        "launcherLogoCustomPath": "",
+        "launcherLogoColorOverride": "",
+        "launcherLogoSizeOffset": 0,
+        "launcherLogoBrightness": 0.5,
+        "launcherLogoContrast": 1,
+        "maxVisibleApps": 0,
+        "maxVisibleRunningApps": 0,
+        "showOverflowBadge": true,
+        "showTrash": false,
+        "trashFileManager": "default",
+        "trashCustomCommand": "",
+        "magnification": false,
+        "magnificationScale": 130,
+        "magnificationProfile": "parabolic",
+        "magnificationExpand": false,
+        "order": [],
+        "widgets": [
+          {
+            "id": "dock_launcher",
+            "widgetId": "dockLauncher",
+            "enabled": true
+          },
+          {
+            "id": "dock_apps",
+            "widgetId": "appsDock",
+            "enabled": true
+          },
+          {
+            "id": "dock_trash",
+            "widgetId": "dockTrash",
+            "enabled": true
+          }
+        ]
+      }
+    ],
+    "desktopWidgetInstances": [
+      {
+        "id": "dw_1797602505585_3cqhc0fqz",
+        "widgetType": "audioFx",
+        "name": "AudioFX",
+        "enabled": true,
+        "config": {
+          "displayPreferences": [
+            "all"
+          ],
+          "form": "blocks",
+          "smoothing": 1,
+          "discForm": "glow",
+          "edge": "left",
+          "depth": 600,
+          "taperWidth": 25,
+          "bands": 45,
+          "sensitivity": 150,
+          "noiseReduction": 6,
+          "frameRate": 60,
+          "glowStrength": 300,
+          "glowThreshold": 45,
+          "discTurn": 10,
+          "discBars": 60,
+          "discAmp": 90,
+          "discRing": 5,
+          "lineWidth": 2,
+          "glowMode": "sync",
+          "glowIdle": "glow",
+          "fgOpacity": 100,
+          "glowBloom": 300,
+          "glowFps": 60,
+          "glowColors": "all",
+          "discOpacity": 100
+        }
+      },
+      {
+        "id": "dw_1797614704632_7k6q7ruv1",
+        "widgetType": "persona5Calendar",
+        "name": "Persona 5 Calendar",
+        "enabled": true,
+        "config": {
+          "displayPreferences": [
+            "all"
+          ],
+          "themeVersion": "dynamic",
+          "animateWeather": true,
+          "todMode": "solar",
+          "clickAction": "refresh",
+          "animInterval": 200
+        }
+      },
+      {
+        "id": "dw_1797699446322_wdg38gxug",
+        "widgetType": "pureLyricsPlus",
+        "name": "Pure Lyrics+",
+        "enabled": true,
+        "config": {
+          "displayPreferences": [
+            "all"
+          ],
+          "fontFamily": "dms",
+          "oneLine": false,
+          "smoothSweep": true,
+          "lowPower": false,
+          "glow": true,
+          "backgroundOpacity": 100,
+          "borderOpacity": 0,
+          "depthBlur": 40,
+          "showPlayer": false,
+          "singerName": "change"
+        }
+      }
+    ],
+    "dashTabs": [
+      {
+        "id": "overview",
+        "enabled": true
+      },
+      {
+        "id": "media",
+        "enabled": true
+      },
+      {
+        "id": "notifications",
+        "enabled": true
+      },
+      {
+        "id": "wallpaper",
+        "enabled": true
+      },
+      {
+        "id": "weather",
+        "enabled": true
+      },
+      {
+        "id": "wellbeing",
+        "enabled": false
+      },
+      {
+        "id": "settings",
+        "enabled": true
+      },
+      {
+        "id": "profiles",
+        "enabled": false
+      }
+    ],
+    "dashCards": [
+      {
+        "id": "clock",
+        "w": 2,
+        "h": 1
+      },
+      {
+        "id": "weather",
+        "w": 1,
+        "h": 1
+      },
+      {
+        "id": "notifications",
+        "w": 3,
+        "h": 5
+      },
+      {
+        "id": "calendar",
+        "w": 3,
+        "h": 3
+      },
+      {
+        "id": "media",
+        "w": 3,
+        "h": 1
+      }
+    ],
+    "dashOptions": {
+      "media": {
+        "animatedArt": true,
+        "cardBackgrounds": true,
+        "artStyle": "disc",
+        "titleFont": "display",
+        "panelColumns": 3,
+        "panelRows": 2
+      }
+    },
+    "niriLayoutGapsOverride": 24,
+    "hyprlandLayoutGapsOverride": 12,
+    "hyprlandLayoutGapsOutOverride": 22,
+    "hyprlandBlurVariant": "frost",
+    "hyprlandGlowRange": 12,
+    "hyprlandWobbleIntensity": 4,
+    "hyprlandWobbleStiffness": 896,
+    "hyprlandMotionBlurEnabled": true,
+    "hyprlandMotionBlurSamples": 5,
+    "hyprlandTilingLayout": "scrolling",
+    "hyprlandScrollingFullscreenOneColumn": false,
+    "hyprlandBlurProportional": true,
+    "compositorAnimationPreset": "stock",
+    "compositorAnimationSlowdown": 0.6,
+    "motionDuration": 0,
+    "springBounce": 2,
+    "motionEffect": 3,
+    "dankLauncherV2Size": "micro",
+    "launcherStyle": "island",
+    "launcherEnterAction": "focus",
+    "notificationDedupeEnabled": false,
+    "notificationPopupPosition": 3,
+    "builtInPluginSettings": {
+      "dms_qr_generator": {
+        "trigger": "qrg"
+      },
+      "dms_power": {
+        "trigger": "pw"
+      },
+      "dms_clipboard_search": {
+        "trigger": "cb"
+      },
+      "dms_settings_search": {
+        "trigger": "?"
+      }
+    },
+    "screenshotSaveFile": false,
+    "screenshotNotify": false,
+    "screenshotAnnotate": true
+  },
+  "session": {
+    "materialWallpapers": {
+      "": {
+        "shared": {
+          "preset": "dune",
+          "seed": "#9bd49e"
+        }
+      },
+      "HDMI-A-1": {
+        "shared": {
+          "preset": "dank",
+          "seed": "#9bd49e"
+        }
+      }
+    },
+    "materialWallpaperProfiles": {},
+    "wallpaperPath": "/home/ray/Imagens/Wallpapers/real-life/metro.png",
+    "perMonitorWallpaper": true,
+    "perModeWallpaper": false,
+    "monitorWallpapers": {
+      "HDMI-A-1": "/home/ray/Imagens/Wallpapers/real-life/inside-green-metro-train.jpg"
+    },
+    "monitorWallpaperFillModes": {},
+    "wallpaperPathLight": "",
+    "wallpaperPathDark": "",
+    "monitorWallpapersLight": {},
+    "monitorWallpapersDark": {},
+    "wallpaperTransition": "random",
+    "wallpaperTransitionDuration": 550,
+    "includedTransitions": [
+      "fade",
+      "wipe",
+      "disc",
+      "stripes",
+      "iris bloom",
+      "pixelate",
+      "portal",
+      "tiles",
+      "ripple"
+    ],
+    "wallpaperCyclingEnabled": false,
+    "wallpaperCyclingRandom": false,
+    "wallpaperCyclingRecursive": false,
+    "wallpaperCyclingMode": "interval",
+    "wallpaperCyclingInterval": 300,
+    "wallpaperCyclingTime": "06:00",
+    "wallpaperCyclingFolderPath": "",
+    "monitorCyclingSettings": {
+      "HDMI-A-1": {
+        "enabled": false,
+        "random": true,
+        "recursive": true,
+        "mode": "interval",
+        "interval": 45,
+        "time": "06:00",
+        "folderPath": ""
+      }
+    },
+    "wallpaperCyclingVideoEnd": false,
+    "wallpaperHideMismatched": false,
+    "isLightMode": false,
+    "themeModeAutoEnabled": false,
+    "themeModeAutoMode": "time",
+    "themeModeStartHour": 18,
+    "themeModeStartMinute": 0,
+    "themeModeEndHour": 6,
+    "themeModeEndMinute": 0,
+    "themeModeShareGammaSettings": true,
+    "barPinnedApps": [],
+    "hiddenTrayIds": [],
+    "trayItemOrder": [],
+    "islandFreePositions": {},
+    "dockPins": {
+      "dock": [
+        "dms_notepad",
+        "dms_sysmon",
+        "dms_colorpicker",
+        "dms_qr_generator",
+        "dms_settings"
+      ]
+    },
+    "desktopWidgetInstancePositions": {
+      "dw_1797602505585_3cqhc0fqz": {
+        "HDMI-A-1": {
+          "x": 24,
+          "y": 24,
+          "anchorY": "end",
+          "width": 360,
+          "height": 360
+        },
+        "HDMI-A-2": {
+          "width": 360,
+          "height": 360,
+          "x": 24,
+          "y": 24,
+          "anchorY": "end"
+        },
+        "HDMI-2": {
+          "width": 360,
+          "height": 360,
+          "x": 0,
+          "y": 0,
+          "anchorX": "center",
+          "anchorY": "center"
+        },
+        "HDMI-1": {
+          "width": 360,
+          "height": 360,
+          "x": 0,
+          "y": 0,
+          "anchorX": "center",
+          "anchorY": "center"
+        }
+      },
+      "dw_1797614704632_7k6q7ruv1": {
+        "HDMI-A-1": {
+          "width": 400,
+          "height": 313,
+          "x": 24,
+          "y": 24,
+          "anchorX": "end",
+          "anchorY": "end"
+        },
+        "HDMI-A-2": {
+          "width": 400,
+          "height": 313,
+          "x": 24,
+          "y": 24,
+          "anchorX": "end",
+          "anchorY": "end"
+        },
+        "HDMI-2": {
+          "width": 400,
+          "height": 313,
+          "x": 0,
+          "y": 0,
+          "anchorX": "center",
+          "anchorY": "center"
+        },
+        "HDMI-1": {
+          "width": 400,
+          "height": 313,
+          "x": 0,
+          "y": 0,
+          "anchorX": "center",
+          "anchorY": "center"
+        }
+      },
+      "dw_1797699446322_wdg38gxug": {
+        "HDMI-A-1": {
+          "x": 60,
+          "y": 60,
+          "width": 300,
+          "height": 630
+        },
+        "HDMI-A-2": {
+          "width": 240,
+          "height": 600,
+          "x": 80,
+          "y": 80
+        }
+      }
+    },
+    "desktopWidgetGridSettings": {
+      "HDMI-A-1": {
+        "size": 30,
+        "enabled": true
+      },
+      "HDMI-A-2": {
+        "enabled": true
+      }
+    },
+    "lockScreenAutoPositions": {
+      "HDMI-A-1": {
+        "width": 2560,
+        "height": 1080,
+        "positions": {}
+      }
+    },
+    "lockScreenWidgetGridSettings": {}
+  },
+  "thumbnail": "",
+  "thumbnailUpdated": 0,
+  "created": 1797599739858,
+  "pluginSettings": {
+    "quickCapture": {
+      "enabled": false
+    },
+    "emojiLauncher": {
+      "enabled": true
+    },
+    "musicTheme": {
+      "enabled": true,
+      "matugenScheme": "scheme-tonal-spot",
+      "holdMs": "-1",
+      "debounceMs": "250"
+    },
+    "audioFx": {
+      "enabled": true,
+      "colorChoice": "primary",
+      "fgOpacity": 100,
+      "sensitivity": 160,
+      "noiseReduction": 0,
+      "onlyWhilePlaying": true,
+      "idleSeconds": 5,
+      "glowOn": true,
+      "glowIdle": "off",
+      "glowColor": "image",
+      "discTurn": 10,
+      "discForm": "glow",
+      "discOpacity": 100,
+      "discBars": 90,
+      "discAmp": 200,
+      "discRing": 5,
+      "edge": "left",
+      "depth": 600,
+      "form": "wave",
+      "sideInset": 0,
+      "smoothing": 4,
+      "bgOpacity": 0,
+      "frameRate": 60,
+      "glowStrength": 300,
+      "glowBloom": 300,
+      "glowThreshold": 15,
+      "discTint": 0,
+      "bands": 56,
+      "taperWidth": 15,
+      "lineWidth": 2,
+      "glowMode": "sync",
+      "glowColors": "all",
+      "glowFps": 60,
+      "taper": false
+    },
+    "waywallenTheme": {
+      "enabled": true
+    },
+    "depthscape": {
+      "enabled": true,
+      "lastOutputs": {
+        "HDMI-A-1": {
+          "wallpaper": "/home/ray/Imagens/Wallpapers/ultrakill/v1-ascending.png",
+          "parametersKey": "d2m1:small:0.3000:0.0800",
+          "maskPath": "/home/ray/.config/dms/plugins/depthscape/.data/cache/masks/f23fc19b57077f58c4a66b0ea225895044de647b4c9699bdca40ec56b232b219-afb6a5c28f3b6bf1-d2-i518-m1-t0.3000-f0.0800.png",
+          "bbox": [
+            421,
+            472,
+            1497,
+            1079
+          ],
+          "width": 1920,
+          "height": 1080,
+          "palettePath": "/home/ray/.config/dms/plugins/depthscape/.data/cache/palettes/f23fc19b57077f58c4a66b0ea225895044de647b4c9699bdca40ec56b232b219-p2.json"
+        }
+      }
+    },
+    "dmsThemeSync": {
+      "enabled": true,
+      "folderColorBaseThemeDark": "",
+      "folderColorBaseThemeLight": "",
+      "folderColorBaseTheme": ""
+    },
+    "lyricsOnPanel": {
+      "enabled": true
+    },
+    "pureLyricsPlus": {
+      "enabled": true
+    },
+    "windowFx": {
+      "enabled": true,
+      "kind": "glitch",
+      "openKind": "pixel",
+      "glow": true,
+      "duration": 1266,
+      "openDuration": 1255
+    }
+  }
+}
