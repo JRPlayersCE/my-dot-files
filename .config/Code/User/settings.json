@@ -2,10 +2,7 @@
   "chat.disableAIFeatures": true,
   "editor.formatOnPaste": true,
   "editor.formatOnSave": true,
-  "editor.fontFamily": "'JetBrainsMono Nerd Font', Consolas, 'Courier New', monospace",
-  "terminal.integrated.fontFamily": "'JetBrainsMono Nerd Font'",
   "editor.fontWeight": "normal",
-  "workbench.iconTheme": "material-icon-theme",
   "git.autofetch": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "[lua]": {

@@ -1,4 +1,0 @@
-checked=1794052775
-latest=v4.9.0
-url=https://github.com/StSchwerdtfeger/mousiki-plus/releases/tag/v4.9.0
-notified=v4.9.0
