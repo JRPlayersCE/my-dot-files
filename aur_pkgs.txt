@@ -1,4 +1,0 @@
-arronax
-rokit-bin
-visual-studio-code-bin
-protonup-qt-bin
