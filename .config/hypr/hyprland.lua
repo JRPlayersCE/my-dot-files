@@ -21,6 +21,12 @@ hl.config({
 			natural_scroll = true,
 		},
 	},
+	cursor = {
+		no_warps = true,
+	},
+	scrolling = {
+		focus_fit_method = 0,
+	},
 	general = {
 		gaps_in = 5,
 		gaps_out = 5,
@@ -35,9 +41,10 @@ hl.config({
 			enabled = true,
 			range = 30,
 			render_power = 4,
-			offset = "0 5",
+			offset = { 0, 5 },
 			color = "rgba(00000070)",
 		},
+		-- screen_shader = os.getenv("HOME") .. "/.config/hypr/shaders/cyberpsychosis.frag",
 	},
 	misc = {
 		disable_hyprland_logo = true,
@@ -48,6 +55,9 @@ hl.config({
 	},
 	master = {
 		mfact = 0.5,
+	},
+	debug = {
+		damage_tracking = 0,
 	},
 })
 
